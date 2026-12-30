@@ -10,7 +10,7 @@ https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd
 https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
 
 
-#EXTINF:-1 tvg-id="ZonaLatina" tvg-name="Zona Latina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cd/Zona_Latina.png", Zona Latina | CL
+#EXTINF:-1 tvg-id="ZonaLatina.cl@SD" tvg-name="Zona Latina" tvg-logo="https://i.imgur.com/lMyZZtk.png", Zona Latina | CL
 #EXTVLCOPT:network-caching=1000
 http://181.78.79.131:8000/play/a0su
 
