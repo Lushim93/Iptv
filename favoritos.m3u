@@ -3,12 +3,6 @@
 #EXTINF:-1 tvg-id="1733" tvg-name="Canal 13" tvg-logo="https://cdn.m3u.cl/logo/1733_Canal_13.png", Canal 13 | CL
 https://redirector.dps.live/hls/13cl/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:0 tvg-id="TVN" tvg-name="TVN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/TVN_logo_2020.svg" group-title="Chile", TVN | CL
-#EXTGRP:Chile
-#EXTVLCOPT:network-caching=1000
-URL_ACTIVA_DE_TVN
-
-
 #EXTINF:-1 tvg-id="1569" tvg-name="CHV" tvg-logo="https://cdn.m3u.cl/logo/1569_CHV.png", CHV | CL
 https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8?PlaylistM3UCL
 
