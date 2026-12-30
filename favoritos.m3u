@@ -3,6 +3,8 @@
 #EXTINF:-1 tvg-id="1733" tvg-name="Canal 13" tvg-logo="https://cdn.m3u.cl/logo/1733_Canal_13.png", Canal 13 | CL
 https://redirector.dps.live/hls/13cl/playlist.m3u8?PlaylistM3UCL
 
+https://cl-v1-c-e-aa1.cdn.mdstrm.com/live-stream/5346f657c1e6f5810b5b9df3/media_2500_20261230T034819_357317.ts?aid=51c2f628b440bd797900051f&dnt=true&dual_render=1&uid=cYv5hZmcPRoUTSH91u9XDUK6JfVJFYtu&sid=bbiiu0pyTwqH9gJHwO5KEhVZE8LkWLK9&pid=4QwM3HxCw75TfRxAbe8EKggylGPWeXw7&ref=mdstrm.com&ext_pb=0&es=cl-v1-c-e-aa1.cdn.mdstrm.com&ote=1798688914764&ot=l44svZHmRQFxbfAoXFHTWw&proto=https&pz=cl&CMCD=bl%3D20100%2Cbr%3D2891%2Ccid%3D%225346f657c1e6f5810b5b9df3%22%2Cd%3D10000%2Cmtp%3D238800%2Cot%3Dav%2Csf%3Dh%2Csid%3D%224QwM3HxCw75TfRxAbe8EKggylGPWeXw7%22%2Ctb%3D2891
+
 #EXTINF:-1 tvg-id="1569" tvg-name="CHV" tvg-logo="https://cdn.m3u.cl/logo/1569_CHV.png", CHV | CL
 https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8?PlaylistM3UCL
 
